@@ -1,0 +1,22 @@
+[
+  {
+    "nome": "Conta Poupança",
+    "descricao": "Produto simples para guardar dinheiro com rendimento básico.",
+    "risco": "baixo"
+  },
+  {
+    "nome": "Empréstimo Consignado",
+    "descricao": "Crédito com desconto direto em folha, indicado para quem tem renda fixa.",
+    "risco": "médio"
+  },
+  {
+    "nome": "Seguro Saúde",
+    "descricao": "Plano de proteção para despesas médicas inesperadas.",
+    "risco": "baixo"
+  },
+  {
+    "nome": "Cartão de Crédito Básico",
+    "descricao": "Cartão com limite reduzido e controle de gastos.",
+    "risco": "médio"
+  }
+]

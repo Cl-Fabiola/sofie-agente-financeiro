@@ -1,0 +1,22 @@
+[
+  {
+    "nome": "Bolsa Família",
+    "renda_per_capita_max": 218,
+    "fonte": "https://www.gov.br/bolsafamilia"
+  },
+  {
+    "nome": "Auxílio Gás",
+    "renda_per_capita_max": 300,
+    "fonte": "https://www.gov.br/auxiliogas"
+  },
+  {
+    "nome": "Minha Casa Minha Vida",
+    "renda_per_capita_max": 800,
+    "fonte": "https://www.gov.br/mcmv"
+  },
+  {
+    "nome": "Aposentadoria por Incapacidade",
+    "renda_per_capita_max": 1200,
+    "fonte": "https://www.gov.br/inss"
+  }
+]

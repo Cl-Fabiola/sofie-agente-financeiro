@@ -1,0 +1,6 @@
+src/
+├── app.py              # Aplicação principal (Streamlit)
+├── agente.py           # Lógica do agente
+├── config.py           # Configurações internas (sem chaves externas)
+├── requirements.txt    # Dependências
+└── README.md           # Documento explicativo
